@@ -7,9 +7,9 @@
 
 **Research · Innovation · Security**
 
-![Multimedia Security](https://img.shields.io/badge/Multimedia-Security-234B73?style=for-the-badge&logo=shield&logoColor=white)
+![Multimedia Security](https://img.shields.io/badge/Multimedia-Security-234B73?style=for-the-badge)
 ![Information Hiding](https://img.shields.io/badge/Information-Hiding-347E8E?style=for-the-badge)
-![Digital Forensics](https://img.shields.io/badge/Digital-Forensics-466B99?style=for-the-badge)
+![Image Forensics](https://img.shields.io/badge/Image-Forensics-466B99?style=for-the-badge)
 
 [![GitHub](https://img.shields.io/badge/GitHub-SUEP--MAS-181717?style=flat-square&logo=github)](https://github.com/SUEP-MAS)
 ![Location](https://img.shields.io/badge/Location-Shanghai%2C%20China-456990?style=flat-square)
@@ -23,7 +23,7 @@
 
 Welcome to the **Multimedia Security Group** at **Shanghai University of Electric Power (SUEP)**.
 
-Our research investigates fundamental and applied problems in multimedia security and information hiding, bridging theoretical research with real-world applications.
+Our research focuses on multimedia security, particularly image steganography, robust information hiding, steganalysis, and image forgery detection. We explore both fundamental methodologies and practical solutions for multimedia security in complex real-world environments.
 
 This organization serves as a platform for sharing research implementations, academic resources, and open-source projects.
 
@@ -35,38 +35,38 @@ This organization serves as a platform for sharing research implementations, aca
 
 ### 🖼️ Image Steganography
 
-- High-capacity information hiding
-- Robust image steganography
-- Deep learning-based steganography
+- High-capacity steganography
+- Deep image steganography
+- Image-in-image steganography
 
 </td>
 <td width="50%" valign="top">
 
-### 🔍 Steganalysis
+### 🔐 Robust Information Hiding
 
-- Steganographic content detection
-- Security evaluation
-- Deep learning-based steganalysis
+- Robust image steganography
+- Real-world channel modeling
+- Social network transmission
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 Digital Watermarking
+### 🔍 Image Steganalysis
 
-- Robust digital watermarking
-- Copyright protection
-- Ownership authentication
+- Steganographic content detection
+- Deep learning-based steganalysis
+- Steganographic security evaluation
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ Multimedia Forensics
+### 🛡️ Image Forgery Detection
 
 - Image manipulation detection
-- Multimedia content authentication
-- Digital image forensic analysis
+- Forgery localization
+- Image authenticity verification
 
 </td>
 </tr>
@@ -78,7 +78,15 @@ This organization serves as a platform for sharing research implementations, aca
 
 > Exploring the frontiers of multimedia security through research and innovation.
 
-Selected publications and their corresponding implementations will be updated here.
+Selected research publications and their corresponding implementations will be updated here.
+
+### Information Hiding & Steganography
+
+| Project | Publication | Year | Resources |
+| :--- | :--- | :---: | :--- |
+| Coming soon | — | — | — |
+
+### Image Forensics & Forgery Detection
 
 | Project | Publication | Year | Resources |
 | :--- | :--- | :---: | :--- |
@@ -90,6 +98,8 @@ Publication template:
 | **Project Name** | Journal / Conference | Year | [Paper](URL) · [Code](URL) |
 
 -->
+
+---
 
 ## 💻 Research & Development
 
