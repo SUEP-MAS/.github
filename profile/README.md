@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:11243F,50:214C78,100:39869B&height=230&section=header&text=SUEP%20%7C%20MAS&fontSize=58&fontColor=FFFFFF&fontAlignY=35&desc=Multimedia%20Security%20Group&descSize=23&descAlignY=58" />
@@ -7,9 +6,10 @@
 
 **Research · Innovation · Security**
 
-![Multimedia Security](https://img.shields.io/badge/Multimedia-Security-234B73?style=for-the-badge)
-![Information Hiding](https://img.shields.io/badge/Information-Hiding-347E8E?style=for-the-badge)
-![Image Forensics](https://img.shields.io/badge/Image-Forensics-466B99?style=for-the-badge)
+![AI Security](https://img.shields.io/badge/AI%20Security-234B73?style=for-the-badge)
+![Steganography & Steganalysis](https://img.shields.io/badge/Steganography%20%26%20Steganalysis-347E8E?style=for-the-badge)
+![Multimedia Forensics](https://img.shields.io/badge/Multimedia%20Forensics-466B99?style=for-the-badge)
+![Smart Grid Security](https://img.shields.io/badge/Smart%20Grid%20Security-246B67?style=for-the-badge)
 
 [![GitHub](https://img.shields.io/badge/GitHub-SUEP--MAS-181717?style=flat-square&logo=github)](https://github.com/SUEP-MAS)
 ![Location](https://img.shields.io/badge/Location-Shanghai%2C%20China-456990?style=flat-square)
@@ -23,50 +23,82 @@
 
 Welcome to the **Multimedia Security Group** at **Shanghai University of Electric Power (SUEP)**.
 
-Our research focuses on multimedia security, particularly image steganography, robust information hiding, steganalysis, and image forgery detection. We explore both fundamental methodologies and practical solutions for multimedia security in complex real-world environments.
+Our research focuses on four main areas: **artificial intelligence security, steganography and steganalysis, multimedia forensics, and smart grid security**. We investigate fundamental and practical security problems in intelligent systems, multimedia content, and power grid infrastructures.
 
 This organization serves as a platform for sharing research implementations, academic resources, and open-source projects.
 
-## 🔬 Research Directions
+## <img src="https://api.iconify.design/lucide/microscope.svg?color=%23488FC2" width="24" height="24" alt=""> Research Directions
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### 🖼️ Image Steganography
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=10&amp;color=0:245494,100:63C1FC" width="100%" alt="">
 
-- High-capacity steganography
-- Deep image steganography
-- Image-in-image steganography
+<h3>
+<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%234E95E6" width="38" height="38" alt="">
+<br>
+Artificial Intelligence Security
+</h3>
+
+<p>
+Training data integrity<br>
+Robustness to adversarial inputs<br>
+Security evaluation of AI models
+</p>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### 🔐 Robust Information Hiding
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=10&amp;color=0:146A72,100:5CDAC1" width="100%" alt="">
 
-- Robust image steganography
-- Real-world channel modeling
-- Social network transmission
+<h3>
+<img src="https://api.iconify.design/lucide/layers.svg?color=%2323A69A" width="38" height="38" alt="">
+<br>
+Steganography &amp; Steganalysis
+</h3>
+
+<p>
+High-capacity image steganography<br>
+Robust information hiding<br>
+Deep learning-based steganalysis
+</p>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### 🔍 Image Steganalysis
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=10&amp;color=0:544AA3,100:B8ACFF" width="100%" alt="">
 
-- Steganographic content detection
-- Deep learning-based steganalysis
-- Steganographic security evaluation
+<h3>
+<img src="https://api.iconify.design/lucide/scan-search.svg?color=%239085E6" width="38" height="38" alt="">
+<br>
+Multimedia Forensics
+</h3>
+
+<p>
+Image forgery detection<br>
+Forgery localization<br>
+Multimedia authenticity verification
+</p>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-### 🛡️ Image Forgery Detection
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=10&amp;color=0:B3652B,100:F8C867" width="100%" alt="">
 
-- Image manipulation detection
-- Forgery localization
-- Image authenticity verification
+<h3>
+<img src="https://api.iconify.design/lucide/zap.svg?color=%23DE9435" width="38" height="38" alt="">
+<br>
+Smart Grid Security
+</h3>
+
+<p>
+Smart grid data integrity<br>
+Anomaly detection in grid readings<br>
+Secure grid monitoring and control
+</p>
 
 </td>
 </tr>
@@ -76,17 +108,27 @@ This organization serves as a platform for sharing research implementations, aca
 
 ## 📚 Publications & Projects
 
-> Exploring the frontiers of multimedia security through research and innovation.
+Selected research publications and their corresponding open-source implementations will be updated here.
 
-Selected research publications and their corresponding implementations will be updated here.
-
-### Information Hiding & Steganography
+### Artificial Intelligence Security
 
 | Project | Publication | Year | Resources |
 | :--- | :--- | :---: | :--- |
 | Coming soon | — | — | — |
 
-### Image Forensics & Forgery Detection
+### Steganography & Steganalysis
+
+| Project | Publication | Year | Resources |
+| :--- | :--- | :---: | :--- |
+| Coming soon | — | — | — |
+
+### Multimedia Forensics
+
+| Project | Publication | Year | Resources |
+| :--- | :--- | :---: | :--- |
+| Coming soon | — | — | — |
+
+### Smart Grid Security
 
 | Project | Publication | Year | Resources |
 | :--- | :--- | :---: | :--- |
@@ -118,7 +160,7 @@ Publication template:
 
 ## 🤝 Contact & Collaboration
 
-We welcome academic exchanges and research collaborations in multimedia security and related fields.
+We welcome academic exchanges and research collaborations in artificial intelligence security, steganography and steganalysis, multimedia forensics, smart grid security, and related fields.
 
 | | Information |
 | :--- | :--- |
